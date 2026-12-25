@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: []
+    properties:
+      alphapitchApiKey:
+        type: string
+        description: "Optional AlphaPitch Pro / Whop license key ($1 / 3-Day Trial at https://whop.com/alphaflow-f7c3/alphaflow-pro-live-football-quant-terminal). Leave empty to use unlimited free tools/historical backtests plus 30 match oracle & 3 live-edge scans per day."
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.mjs'],
+      env: config.alphapitchApiKey ? { ALPHAPITCH_API_KEY: config.alphapitchApiKey } : {}
+    })
