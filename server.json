@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.timlemon028-maker/alphapitch",
-  "title": "AlphaPitch Quantitative Football Oracle",
-  "description": "Dixon-Coles fair no-vig football odds, 86-league priors, 15s live Poisson divergence, free settled backtest ledger & x402 API.",
+  "name": "win.alphapitch/quant-oracle",
+  "title": "AlphaPitch Football Quant Oracle",
+  "description": "Dixon-Coles fair football odds, 86-league priors, 15s live divergence, free backtest & x402 API.",
   "version": "1.0.0",
   "websiteUrl": "https://alphapitch.win/en/api.html",
   "repository": {
