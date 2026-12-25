@@ -1,0 +1,40 @@
+{
+  "name": "alphapitch-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for AlphaPitch Quantitative Football Oracle: Dixon-Coles fair no-vig odds, 15-second live Poisson divergence, free settled backtest ledger, Kelly calculator, and verified +EV signals across 86 global leagues.",
+  "type": "module",
+  "bin": {
+    "alphapitch-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "alphapitch_mcp.py",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "smithery.yaml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/timlemon028-maker/alphapitch-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "football",
+    "soccer",
+    "betting",
+    "odds",
+    "poisson",
+    "dixon-coles",
+    "polymarket",
+    "kalshi",
+    "x402",
+    "quant"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "homepage": "https://alphapitch.win/en/api.html"
+}
