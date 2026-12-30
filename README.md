@@ -1,5 +1,7 @@
 # AlphaPitch Quantitative Football Oracle — MCP Server & x402 API
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/timlemon028-maker-alphapitch-mcp-tzt6ww?v=00d86519231e94b173532980e60e8665)](https://m8ven.ai/mcp/timlemon028-maker-alphapitch-mcp-tzt6ww?s=readme)
+
 Give any AI agent (Claude, Cursor, ChatGPT, Antigravity, LangChain, or Polymarket/Kalshi trading bots) real-time **no-vig Dixon-Coles football fair odds**, 86-league empirical benchmarks, 60-day squad importance weights, and 15-second live line divergence telemetry.
 
 - **Remote MCP Endpoint (Zero Install)**: `https://alphapitch.win/mcp` (Streamable HTTP, JSON-RPC 2.0)
